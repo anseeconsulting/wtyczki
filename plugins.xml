@@ -59,10 +59,10 @@
     <download_url>https://raw.githubusercontent.com/anseeconsulting/wtyczki/main/scalanie_bdot10k_plugin_v1_9_1.zip</download_url>
   </pyqgis_plugin>
 
-  <pyqgis_plugin name="Projekt Startowy Ansee" version="2.0.8">
+  <pyqgis_plugin name="Projekt Startowy Ansee" version="2.0.9">
     <description><![CDATA[Wczytywanie grup warstw z wyszukiwarką opisów oraz generowanie projektu startowego.]]></description>
     <about><![CDATA[Wtyczka pozwala na szybkie dodawanie grup warstw do otwartego projektu QGIS, przeszukiwanie zawartości grup po opisach oraz generowanie nowego projektu zbiorczego.]]></about>
-    <version>2.0.8</version>
+    <version>2.0.9</version>
     <qgis_minimum_version>3.28</qgis_minimum_version>
     <qgis_maximum_version>4.99</qgis_maximum_version>
     <homepage>https://github.com/anseeconsulting/wtyczki</homepage>
